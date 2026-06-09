@@ -53,10 +53,19 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Account | Get account resource |
-| Buckets | Get returns a list of buckets |
+<details>
+<summary><b>Account</b> (1 operations)</summary>
+
+- Get Account Resource
+
+</details>
+
+<details>
+<summary><b>Buckets</b> (1 operations)</summary>
+
+- Get Returns a list of buckets
+
+</details>
 
 ---
 

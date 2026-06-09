@@ -4,14 +4,14 @@ import { bucketsDescription } from './resources/buckets';
 
 export class Runscope implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'runscope',
+		displayName: 'Runscope',
 		name: 'N8nDevRunscope',
 		icon: { light: 'file:./runscope.png', dark: 'file:./runscope.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Manage Runscope programmatically.',
-		defaults: { name: 'runscope' },
+		defaults: { name: 'Runscope' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

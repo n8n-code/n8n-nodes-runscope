@@ -8,7 +8,7 @@ import type {
 export class RunscopeApi implements ICredentialType {
 	name = 'N8nDevRunscopeApi';
 
-	displayName = 'runscope API';
+	displayName = 'Runscope API';
 
 	icon: Icon = { light: 'file:../nodes/Runscope/runscope.png', dark: 'file:../nodes/Runscope/runscope.dark.png' };
 
@@ -22,7 +22,7 @@ export class RunscopeApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your runscope API server',
+			description: 'The base URL of your Runscope API server',
 		},
 		{
 			displayName: 'API Key',
